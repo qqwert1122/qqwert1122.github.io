@@ -5515,16 +5515,12 @@
           "history_key": "afdc-stations",
           "name": "미국 EV 충전소 수",
           "name_en": "US EV Charging Stations",
-          "display_value": "92,289.0 곳",
+          "display_value": "92,319.0 곳",
           "change_pct": null,
           "change_pct_label": "n/a",
           "change_abs_label": "n/a",
           "unit": "곳",
           "history": [
-            {
-              "date": "2026-10-05",
-              "value": 90082.0
-            },
             {
               "date": "2026-10-06",
               "value": 90084.0
@@ -5760,6 +5756,10 @@
             {
               "date": "2026-12-03",
               "value": 92289.0
+            },
+            {
+              "date": "2026-12-04",
+              "value": 92319.0
             }
           ]
         }
@@ -9174,7 +9174,7 @@
               {
                 "symbol": "000660.KS",
                 "label": "SK하이닉스(000660.KS)",
-                "label_en": "SK hynix",
+                "label_en": "SK(000660.KS)",
                 "metric_id": "4bffa8579327",
                 "display_value": "1,253,000원",
                 "change_pct": -6.282722513089,
@@ -9183,7 +9183,7 @@
               {
                 "symbol": "005930.KS",
                 "label": "삼성전자(005930.KS)",
-                "label_en": "Samsung Electronics",
+                "label_en": "(005930.KS)",
                 "metric_id": "73605cb1caf0",
                 "display_value": "188,800원",
                 "change_pct": -6.069651741293535,
@@ -12964,7 +12964,7 @@
         {
           "symbol": "005930.KS",
           "label": "삼성전자(005930.KS)",
-          "label_en": "005930.KS",
+          "label_en": "(005930.KS)",
           "metric_id": "73605cb1caf0",
           "display_value": "188,800원",
           "change_pct": -6.069651741293535,
