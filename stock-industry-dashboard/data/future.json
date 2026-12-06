@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "categories": [
     "전체",
     "AI",
@@ -5515,16 +5515,12 @@
           "history_key": "afdc-stations",
           "name": "미국 EV 충전소 수",
           "name_en": "US EV Charging Stations",
-          "display_value": "92,350.0 곳",
+          "display_value": "92,311.0 곳",
           "change_pct": null,
           "change_pct_label": "n/a",
           "change_abs_label": "n/a",
           "unit": "곳",
           "history": [
-            {
-              "date": "2026-10-07",
-              "value": 90140.0
-            },
             {
               "date": "2026-10-08",
               "value": 90140.0
@@ -5760,6 +5756,10 @@
             {
               "date": "2026-12-05",
               "value": 92350.0
+            },
+            {
+              "date": "2026-12-06",
+              "value": 92311.0
             }
           ]
         }
