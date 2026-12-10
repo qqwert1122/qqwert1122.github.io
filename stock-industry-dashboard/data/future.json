@@ -3417,17 +3417,13 @@
           "id": "f23893f07b0e",
           "history_key": "equity-RKLB",
           "name": "Rocket Lab(RKLB)",
-          "name_en": "Rocket Lab(RKLB)",
-          "display_value": "$58.06",
-          "change_pct": 1.6100839927716937,
-          "change_pct_label": "+1.6%",
-          "change_abs_label": "$+0.92",
+          "name_en": null,
+          "display_value": "$57.31",
+          "change_pct": -1.2917694721861217,
+          "change_pct_label": "-1.3%",
+          "change_abs_label": "$-0.75",
           "unit": "$",
           "history": [
-            {
-              "date": "2026-09-16",
-              "value": 63.70000076293945
-            },
             {
               "date": "2026-09-17",
               "value": 67.81999969482422
@@ -3663,6 +3659,10 @@
             {
               "date": "2026-12-09",
               "value": 58.060001373291016
+            },
+            {
+              "date": "2026-12-10",
+              "value": 57.31
             }
           ]
         }
@@ -3671,16 +3671,16 @@
         {
           "symbol": "RKLB",
           "label": "Rocket Lab(RKLB)",
-          "label_en": "Rocket Lab(RKLB)",
+          "label_en": "RKLB",
           "metric_id": "f23893f07b0e",
-          "display_value": "$58.06",
-          "change_pct": 1.6100839927716937,
-          "change_pct_label": "+1.6%"
+          "display_value": "$57.31",
+          "change_pct": -1.2917694721861217,
+          "change_pct_label": "-1.3%"
         },
         {
           "symbol": "LMT",
           "label": "Lockheed Martin(LMT)",
-          "label_en": "Lockheed Martin(LMT)",
+          "label_en": "LMT",
           "metric_id": "880406c0aba7",
           "display_value": "$621.8",
           "change_pct": -0.19261523703009154,
@@ -4330,17 +4330,13 @@
                 "id": "f23893f07b0e",
                 "history_key": "equity-RKLB",
                 "name": "Rocket Lab(RKLB)",
-                "name_en": "Rocket Lab(RKLB)",
-                "display_value": "$58.06",
-                "change_pct": 1.6100839927716937,
-                "change_pct_label": "+1.6%",
-                "change_abs_label": "$+0.92",
+                "name_en": null,
+                "display_value": "$57.31",
+                "change_pct": -1.2917694721861217,
+                "change_pct_label": "-1.3%",
+                "change_abs_label": "$-0.75",
                 "unit": "$",
                 "history": [
-                  {
-                    "date": "2026-09-16",
-                    "value": 63.70000076293945
-                  },
                   {
                     "date": "2026-09-17",
                     "value": 67.81999969482422
@@ -4576,6 +4572,10 @@
                   {
                     "date": "2026-12-09",
                     "value": 58.060001373291016
+                  },
+                  {
+                    "date": "2026-12-10",
+                    "value": 57.31
                   }
                 ]
               }
@@ -5008,17 +5008,13 @@
           "id": "b410cee1fb25",
           "history_key": "equity-TSLA",
           "name": "Tesla(TSLA)",
-          "name_en": "Tesla(TSLA)",
-          "display_value": "$349.0",
-          "change_pct": -4.299430399925019,
-          "change_pct_label": "-4.3%",
-          "change_abs_label": "$-15.68",
+          "name_en": null,
+          "display_value": "$350.8",
+          "change_pct": 0.5088565246211596,
+          "change_pct_label": "+0.5%",
+          "change_abs_label": "$+1.78",
           "unit": "$",
           "history": [
-            {
-              "date": "2026-09-16",
-              "value": 358.0799865722656
-            },
             {
               "date": "2026-09-17",
               "value": 366.20001220703125
@@ -5254,6 +5250,10 @@
             {
               "date": "2026-12-09",
               "value": 349.0199890136719
+            },
+            {
+              "date": "2026-12-10",
+              "value": 350.796
             }
           ]
         },
@@ -5261,17 +5261,13 @@
           "id": "d9b2a105ae08",
           "history_key": "equity-TER",
           "name": "Teradyne(TER)",
-          "name_en": "Teradyne(TER)",
-          "display_value": "$228.7",
-          "change_pct": 3.2604773939223453,
-          "change_pct_label": "+3.3%",
-          "change_abs_label": "$+7.22",
+          "name_en": null,
+          "display_value": "$223.0",
+          "change_pct": -2.4752923867145338,
+          "change_pct_label": "-2.5%",
+          "change_abs_label": "$-5.66",
           "unit": "$",
           "history": [
-            {
-              "date": "2026-09-16",
-              "value": 341.1499938964844
-            },
             {
               "date": "2026-09-17",
               "value": 353.1300048828125
@@ -5507,6 +5503,10 @@
             {
               "date": "2026-12-09",
               "value": 228.66000366210938
+            },
+            {
+              "date": "2026-12-10",
+              "value": 223.0
             }
           ]
         },
@@ -5768,38 +5768,38 @@
         {
           "symbol": "TSLA",
           "label": "Tesla(TSLA)",
-          "label_en": "Tesla(TSLA)",
+          "label_en": "TSLA",
           "metric_id": "b410cee1fb25",
-          "display_value": "$349.0",
-          "change_pct": -4.299430399925019,
-          "change_pct_label": "-4.3%"
+          "display_value": "$350.8",
+          "change_pct": 0.5088565246211596,
+          "change_pct_label": "+0.5%"
         },
         {
           "symbol": "UBER",
           "label": "Uber(UBER)",
-          "label_en": "Uber(UBER)",
+          "label_en": "UBER",
           "metric_id": "d3774ca8e71c",
-          "display_value": "$61.57",
-          "change_pct": -1.2984952860237042,
-          "change_pct_label": "-1.3%"
+          "display_value": "$61.17",
+          "change_pct": -0.6496665532025991,
+          "change_pct_label": "-0.6%"
         },
         {
           "symbol": "MBLY",
           "label": "Mobileye(MBLY)",
-          "label_en": "Mobileye(MBLY)",
+          "label_en": "MBLY",
           "metric_id": "37f3343d0417",
-          "display_value": "$4.35",
-          "change_pct": 2.3529389325310124,
-          "change_pct_label": "+2.4%"
+          "display_value": "$4.31",
+          "change_pct": -0.9195380576898504,
+          "change_pct_label": "-0.9%"
         },
         {
           "symbol": "QCOM",
           "label": "Qualcomm(QCOM)",
-          "label_en": "Qualcomm(QCOM)",
+          "label_en": "QCOM",
           "metric_id": "8ba80f881c7d",
-          "display_value": "$161.0",
-          "change_pct": 2.7249549174345633,
-          "change_pct_label": "+2.7%"
+          "display_value": "$157.5",
+          "change_pct": -2.1556819248236603,
+          "change_pct_label": "-2.2%"
         }
       ],
       "breakdown": {
@@ -5918,11 +5918,11 @@
               {
                 "symbol": "TSLA",
                 "label": "Tesla(TSLA)",
-                "label_en": "Tesla(TSLA)",
+                "label_en": "Tesla",
                 "metric_id": "b410cee1fb25",
-                "display_value": "$349.0",
-                "change_pct": -4.299430399925019,
-                "change_pct_label": "-4.3%"
+                "display_value": "$350.8",
+                "change_pct": 0.5088565246211596,
+                "change_pct_label": "+0.5%"
               },
               {
                 "symbol": "",
@@ -5936,11 +5936,11 @@
               {
                 "symbol": "MBLY",
                 "label": "Mobileye(MBLY)",
-                "label_en": "Mobileye(MBLY)",
+                "label_en": "Mobileye",
                 "metric_id": "37f3343d0417",
-                "display_value": "$4.35",
-                "change_pct": 2.3529389325310124,
-                "change_pct_label": "+2.4%"
+                "display_value": "$4.31",
+                "change_pct": -0.9195380576898504,
+                "change_pct_label": "-0.9%"
               }
             ]
           },
@@ -5990,11 +5990,11 @@
               {
                 "symbol": "TSLA",
                 "label": "Tesla(TSLA)",
-                "label_en": "Tesla(TSLA)",
+                "label_en": "Tesla",
                 "metric_id": "b410cee1fb25",
-                "display_value": "$349.0",
-                "change_pct": -4.299430399925019,
-                "change_pct_label": "-4.3%"
+                "display_value": "$350.8",
+                "change_pct": 0.5088565246211596,
+                "change_pct_label": "+0.5%"
               },
               {
                 "symbol": "",
@@ -6062,11 +6062,11 @@
               {
                 "symbol": "TSLA",
                 "label": "Tesla(TSLA)",
-                "label_en": "Tesla(TSLA)",
+                "label_en": "Tesla",
                 "metric_id": "b410cee1fb25",
-                "display_value": "$349.0",
-                "change_pct": -4.299430399925019,
-                "change_pct_label": "-4.3%"
+                "display_value": "$350.8",
+                "change_pct": 0.5088565246211596,
+                "change_pct_label": "+0.5%"
               }
             ]
           },
@@ -6179,11 +6179,11 @@
               {
                 "symbol": "TSLA",
                 "label": "Tesla(TSLA)",
-                "label_en": "Tesla(TSLA)",
+                "label_en": "Tesla",
                 "metric_id": "b410cee1fb25",
-                "display_value": "$349.0",
-                "change_pct": -4.299430399925019,
-                "change_pct_label": "-4.3%"
+                "display_value": "$350.8",
+                "change_pct": 0.5088565246211596,
+                "change_pct_label": "+0.5%"
               },
               {
                 "symbol": "",
@@ -6232,17 +6232,13 @@
                 "id": "b410cee1fb25",
                 "history_key": "equity-TSLA",
                 "name": "Tesla(TSLA)",
-                "name_en": "Tesla(TSLA)",
-                "display_value": "$349.0",
-                "change_pct": -4.299430399925019,
-                "change_pct_label": "-4.3%",
-                "change_abs_label": "$-15.68",
+                "name_en": null,
+                "display_value": "$350.8",
+                "change_pct": 0.5088565246211596,
+                "change_pct_label": "+0.5%",
+                "change_abs_label": "$+1.78",
                 "unit": "$",
                 "history": [
-                  {
-                    "date": "2026-09-16",
-                    "value": 358.0799865722656
-                  },
                   {
                     "date": "2026-09-17",
                     "value": 366.20001220703125
@@ -6478,6 +6474,10 @@
                   {
                     "date": "2026-12-09",
                     "value": 349.0199890136719
+                  },
+                  {
+                    "date": "2026-12-10",
+                    "value": 350.796
                   }
                 ]
               }
@@ -6503,17 +6503,13 @@
                 "id": "b410cee1fb25",
                 "history_key": "equity-TSLA",
                 "name": "Tesla(TSLA)",
-                "name_en": "Tesla(TSLA)",
-                "display_value": "$349.0",
-                "change_pct": -4.299430399925019,
-                "change_pct_label": "-4.3%",
-                "change_abs_label": "$-15.68",
+                "name_en": null,
+                "display_value": "$350.8",
+                "change_pct": 0.5088565246211596,
+                "change_pct_label": "+0.5%",
+                "change_abs_label": "$+1.78",
                 "unit": "$",
                 "history": [
-                  {
-                    "date": "2026-09-16",
-                    "value": 358.0799865722656
-                  },
                   {
                     "date": "2026-09-17",
                     "value": 366.20001220703125
@@ -6749,6 +6745,10 @@
                   {
                     "date": "2026-12-09",
                     "value": 349.0199890136719
+                  },
+                  {
+                    "date": "2026-12-10",
+                    "value": 350.796
                   }
                 ]
               }
@@ -8686,29 +8686,29 @@
         {
           "symbol": "MSFT",
           "label": "Microsoft(MSFT)",
-          "label_en": "Microsoft(MSFT)",
+          "label_en": "MSFT",
           "metric_id": "4af5a09d8c1f",
-          "display_value": "$457.9",
-          "change_pct": -3.9821317815666335,
-          "change_pct_label": "-4.0%"
+          "display_value": "$453.2",
+          "change_pct": -1.027040227563858,
+          "change_pct_label": "-1.0%"
         },
         {
           "symbol": "NVDA",
           "label": "NVIDIA(NVDA)",
-          "label_en": "NVIDIA(NVDA)",
+          "label_en": "NVDA",
           "metric_id": "308bbd1b432a",
-          "display_value": "$132.8",
-          "change_pct": 2.2793829508354735,
-          "change_pct_label": "+2.3%"
+          "display_value": "$132.7",
+          "change_pct": -0.10729356750514008,
+          "change_pct_label": "-0.1%"
         },
         {
           "symbol": "GOOGL",
           "label": "Alphabet(GOOGL)",
-          "label_en": "Alphabet(GOOGL)",
+          "label_en": "GOOGL",
           "metric_id": "fa487176a31c",
-          "display_value": "$282.5",
-          "change_pct": -0.7063712297570968,
-          "change_pct_label": "-0.7%"
+          "display_value": "$280.2",
+          "change_pct": -0.8246649941441642,
+          "change_pct_label": "-0.8%"
         },
         {
           "symbol": "META",
@@ -8799,17 +8799,13 @@
               "id": "308bbd1b432a",
               "history_key": "equity-NVDA",
               "name": "NVIDIA(NVDA)",
-              "name_en": "NVIDIA(NVDA)",
-              "display_value": "$132.8",
-              "change_pct": 2.2793829508354735,
-              "change_pct_label": "+2.3%",
-              "change_abs_label": "$+2.96",
+              "name_en": null,
+              "display_value": "$132.7",
+              "change_pct": -0.10729356750514008,
+              "change_pct_label": "-0.1%",
+              "change_abs_label": "$-0.14",
               "unit": "$",
               "history": [
-                {
-                  "date": "2026-09-16",
-                  "value": 213.89999389648438
-                },
                 {
                   "date": "2026-09-17",
                   "value": 219.33999633789062
@@ -9045,6 +9041,10 @@
                 {
                   "date": "2026-12-09",
                   "value": 132.82000732421875
+                },
+                {
+                  "date": "2026-12-10",
+                  "value": 132.6775
                 }
               ]
             },
@@ -9052,31 +9052,31 @@
               {
                 "symbol": "NVDA",
                 "label": "NVIDIA(NVDA)",
-                "label_en": "NVIDIA(NVDA)",
+                "label_en": "NVIDIA",
                 "metric_id": "308bbd1b432a",
-                "display_value": "$132.8",
-                "change_pct": 2.2793829508354735,
-                "change_pct_label": "+2.3%"
+                "display_value": "$132.7",
+                "change_pct": -0.10729356750514008,
+                "change_pct_label": "-0.1%"
               }
             ],
             "pursuing": [
               {
                 "symbol": "AMD",
                 "label": "AMD(AMD)",
-                "label_en": "AMD(AMD)",
+                "label_en": "AMD",
                 "metric_id": "75ff1ab8f86f",
-                "display_value": "$437.9",
-                "change_pct": 4.508787243104306,
-                "change_pct_label": "+4.5%"
+                "display_value": "$427.1",
+                "change_pct": -2.4574639610651983,
+                "change_pct_label": "-2.5%"
               },
               {
                 "symbol": "GOOGL",
                 "label": "Alphabet(GOOGL)",
-                "label_en": "Alphabet(GOOGL)",
+                "label_en": "Google TPU",
                 "metric_id": "fa487176a31c",
-                "display_value": "$282.5",
-                "change_pct": -0.7063712297570968,
-                "change_pct_label": "-0.7%"
+                "display_value": "$280.2",
+                "change_pct": -0.8246649941441642,
+                "change_pct_label": "-0.8%"
               },
               {
                 "symbol": "AMZN",
@@ -9192,22 +9192,22 @@
               {
                 "symbol": "MU",
                 "label": "Micron(MU)",
-                "label_en": "Micron(MU)",
+                "label_en": "Micron",
                 "metric_id": "df08e35f00ed",
-                "display_value": "$739.1",
-                "change_pct": 11.114784629363417,
-                "change_pct_label": "+11.1%"
+                "display_value": "$728.1",
+                "change_pct": -1.4829269952391977,
+                "change_pct_label": "-1.5%"
               }
             ],
             "pursuing": [
               {
                 "symbol": "TSM",
                 "label": "TSMC(TSM)",
-                "label_en": "TSMC(TSM)",
+                "label_en": "TSMC CoWoS",
                 "metric_id": "f52a4974e818",
-                "display_value": "$341.4",
-                "change_pct": 1.1224907780228666,
-                "change_pct_label": "+1.1%"
+                "display_value": "$337.2",
+                "change_pct": -1.2476914059001531,
+                "change_pct_label": "-1.2%"
               }
             ]
           },
@@ -9248,11 +9248,11 @@
               {
                 "symbol": "MSFT",
                 "label": "Microsoft(MSFT)",
-                "label_en": "Microsoft(MSFT)",
+                "label_en": "Microsoft",
                 "metric_id": "4af5a09d8c1f",
-                "display_value": "$457.9",
-                "change_pct": -3.9821317815666335,
-                "change_pct_label": "-4.0%"
+                "display_value": "$453.2",
+                "change_pct": -1.027040227563858,
+                "change_pct_label": "-1.0%"
               },
               {
                 "symbol": "AMZN",
@@ -9266,11 +9266,11 @@
               {
                 "symbol": "GOOGL",
                 "label": "Alphabet(GOOGL)",
-                "label_en": "Alphabet(GOOGL)",
+                "label_en": "Alphabet",
                 "metric_id": "fa487176a31c",
-                "display_value": "$282.5",
-                "change_pct": -0.7063712297570968,
-                "change_pct_label": "-0.7%"
+                "display_value": "$280.2",
+                "change_pct": -0.8246649941441642,
+                "change_pct_label": "-0.8%"
               },
               {
                 "symbol": "META",
@@ -9347,11 +9347,11 @@
               {
                 "symbol": "GOOGL",
                 "label": "Alphabet(GOOGL)",
-                "label_en": "Alphabet(GOOGL)",
+                "label_en": "Google DeepMind",
                 "metric_id": "fa487176a31c",
-                "display_value": "$282.5",
-                "change_pct": -0.7063712297570968,
-                "change_pct_label": "-0.7%"
+                "display_value": "$280.2",
+                "change_pct": -0.8246649941441642,
+                "change_pct_label": "-0.8%"
               },
               {
                 "symbol": "",
@@ -9419,11 +9419,11 @@
               {
                 "symbol": "GOOGL",
                 "label": "Alphabet(GOOGL)",
-                "label_en": "Alphabet(GOOGL)",
+                "label_en": "Google",
                 "metric_id": "fa487176a31c",
-                "display_value": "$282.5",
-                "change_pct": -0.7063712297570968,
-                "change_pct_label": "-0.7%"
+                "display_value": "$280.2",
+                "change_pct": -0.8246649941441642,
+                "change_pct_label": "-0.8%"
               },
               {
                 "symbol": "META",
@@ -11924,20 +11924,20 @@
         {
           "symbol": "GOOGL",
           "label": "Alphabet(GOOGL)",
-          "label_en": "Alphabet(GOOGL)",
+          "label_en": "GOOGL",
           "metric_id": "fa487176a31c",
-          "display_value": "$282.5",
-          "change_pct": -0.7063712297570968,
-          "change_pct_label": "-0.7%"
+          "display_value": "$280.2",
+          "change_pct": -0.8246649941441642,
+          "change_pct_label": "-0.8%"
         },
         {
           "symbol": "MSFT",
           "label": "Microsoft(MSFT)",
-          "label_en": "Microsoft(MSFT)",
+          "label_en": "MSFT",
           "metric_id": "4af5a09d8c1f",
-          "display_value": "$457.9",
-          "change_pct": -3.9821317815666335,
-          "change_pct_label": "-4.0%"
+          "display_value": "$453.2",
+          "change_pct": -1.027040227563858,
+          "change_pct_label": "-1.0%"
         }
       ],
       "breakdown": {
@@ -12946,11 +12946,11 @@
         {
           "symbol": "GOOGL",
           "label": "Alphabet(GOOGL)",
-          "label_en": "Alphabet(GOOGL)",
+          "label_en": "GOOGL",
           "metric_id": "fa487176a31c",
-          "display_value": "$282.5",
-          "change_pct": -0.7063712297570968,
-          "change_pct_label": "-0.7%"
+          "display_value": "$280.2",
+          "change_pct": -0.8246649941441642,
+          "change_pct_label": "-0.8%"
         },
         {
           "symbol": "SONY",
@@ -14606,17 +14606,13 @@
           "id": "d9b2a105ae08",
           "history_key": "equity-TER",
           "name": "Teradyne(TER)",
-          "name_en": "Teradyne(TER)",
-          "display_value": "$228.7",
-          "change_pct": 3.2604773939223453,
-          "change_pct_label": "+3.3%",
-          "change_abs_label": "$+7.22",
+          "name_en": null,
+          "display_value": "$223.0",
+          "change_pct": -2.4752923867145338,
+          "change_pct_label": "-2.5%",
+          "change_abs_label": "$-5.66",
           "unit": "$",
           "history": [
-            {
-              "date": "2026-09-16",
-              "value": 341.1499938964844
-            },
             {
               "date": "2026-09-17",
               "value": 353.1300048828125
@@ -14852,6 +14848,10 @@
             {
               "date": "2026-12-09",
               "value": 228.66000366210938
+            },
+            {
+              "date": "2026-12-10",
+              "value": 223.0
             }
           ]
         },
@@ -14859,17 +14859,13 @@
           "id": "308bbd1b432a",
           "history_key": "equity-NVDA",
           "name": "NVIDIA(NVDA)",
-          "name_en": "NVIDIA(NVDA)",
-          "display_value": "$132.8",
-          "change_pct": 2.2793829508354735,
-          "change_pct_label": "+2.3%",
-          "change_abs_label": "$+2.96",
+          "name_en": null,
+          "display_value": "$132.7",
+          "change_pct": -0.10729356750514008,
+          "change_pct_label": "-0.1%",
+          "change_abs_label": "$-0.14",
           "unit": "$",
           "history": [
-            {
-              "date": "2026-09-16",
-              "value": 213.89999389648438
-            },
             {
               "date": "2026-09-17",
               "value": 219.33999633789062
@@ -15105,6 +15101,10 @@
             {
               "date": "2026-12-09",
               "value": 132.82000732421875
+            },
+            {
+              "date": "2026-12-10",
+              "value": 132.6775
             }
           ]
         }
@@ -15113,38 +15113,38 @@
         {
           "symbol": "TSLA",
           "label": "Tesla(TSLA)",
-          "label_en": "Tesla(TSLA)",
+          "label_en": "TSLA",
           "metric_id": "b410cee1fb25",
-          "display_value": "$349.0",
-          "change_pct": -4.299430399925019,
-          "change_pct_label": "-4.3%"
+          "display_value": "$350.8",
+          "change_pct": 0.5088565246211596,
+          "change_pct_label": "+0.5%"
         },
         {
           "symbol": "TER",
           "label": "Teradyne(TER)",
-          "label_en": "Teradyne(TER)",
+          "label_en": "TER",
           "metric_id": "d9b2a105ae08",
-          "display_value": "$228.7",
-          "change_pct": 3.2604773939223453,
-          "change_pct_label": "+3.3%"
+          "display_value": "$223.0",
+          "change_pct": -2.4752923867145338,
+          "change_pct_label": "-2.5%"
         },
         {
           "symbol": "NVDA",
           "label": "NVIDIA(NVDA)",
-          "label_en": "NVIDIA(NVDA)",
+          "label_en": "NVDA",
           "metric_id": "308bbd1b432a",
-          "display_value": "$132.8",
-          "change_pct": 2.2793829508354735,
-          "change_pct_label": "+2.3%"
+          "display_value": "$132.7",
+          "change_pct": -0.10729356750514008,
+          "change_pct_label": "-0.1%"
         },
         {
           "symbol": "QCOM",
           "label": "Qualcomm(QCOM)",
-          "label_en": "Qualcomm(QCOM)",
+          "label_en": "QCOM",
           "metric_id": "8ba80f881c7d",
-          "display_value": "$161.0",
-          "change_pct": 2.7249549174345633,
-          "change_pct_label": "+2.7%"
+          "display_value": "$157.5",
+          "change_pct": -2.1556819248236603,
+          "change_pct_label": "-2.2%"
         }
       ],
       "breakdown": {
@@ -15238,11 +15238,11 @@
               {
                 "symbol": "TSLA",
                 "label": "Tesla(TSLA)",
-                "label_en": "Tesla(TSLA)",
+                "label_en": "Tesla Optimus",
                 "metric_id": "b410cee1fb25",
-                "display_value": "$349.0",
-                "change_pct": -4.299430399925019,
-                "change_pct_label": "-4.3%"
+                "display_value": "$350.8",
+                "change_pct": 0.5088565246211596,
+                "change_pct_label": "+0.5%"
               },
               {
                 "symbol": "",
@@ -15352,11 +15352,11 @@
               {
                 "symbol": "TSLA",
                 "label": "Tesla(TSLA)",
-                "label_en": "Tesla(TSLA)",
+                "label_en": "Tesla Optimus",
                 "metric_id": "b410cee1fb25",
-                "display_value": "$349.0",
-                "change_pct": -4.299430399925019,
-                "change_pct_label": "-4.3%"
+                "display_value": "$350.8",
+                "change_pct": 0.5088565246211596,
+                "change_pct_label": "+0.5%"
               },
               {
                 "symbol": "",
@@ -15424,11 +15424,11 @@
               {
                 "symbol": "TSLA",
                 "label": "Tesla(TSLA)",
-                "label_en": "Tesla(TSLA)",
+                "label_en": "Tesla Optimus",
                 "metric_id": "b410cee1fb25",
-                "display_value": "$349.0",
-                "change_pct": -4.299430399925019,
-                "change_pct_label": "-4.3%"
+                "display_value": "$350.8",
+                "change_pct": 0.5088565246211596,
+                "change_pct_label": "+0.5%"
               },
               {
                 "symbol": "",
@@ -15487,11 +15487,11 @@
               {
                 "symbol": "TSLA",
                 "label": "Tesla(TSLA)",
-                "label_en": "Tesla(TSLA)",
+                "label_en": "Tesla Optimus",
                 "metric_id": "b410cee1fb25",
-                "display_value": "$349.0",
-                "change_pct": -4.299430399925019,
-                "change_pct_label": "-4.3%"
+                "display_value": "$350.8",
+                "change_pct": 0.5088565246211596,
+                "change_pct_label": "+0.5%"
               },
               {
                 "symbol": "",
@@ -15621,17 +15621,13 @@
                 "id": "d9b2a105ae08",
                 "history_key": "equity-TER",
                 "name": "Teradyne(TER)",
-                "name_en": "Teradyne(TER)",
-                "display_value": "$228.7",
-                "change_pct": 3.2604773939223453,
-                "change_pct_label": "+3.3%",
-                "change_abs_label": "$+7.22",
+                "name_en": null,
+                "display_value": "$223.0",
+                "change_pct": -2.4752923867145338,
+                "change_pct_label": "-2.5%",
+                "change_abs_label": "$-5.66",
                 "unit": "$",
                 "history": [
-                  {
-                    "date": "2026-09-16",
-                    "value": 341.1499938964844
-                  },
                   {
                     "date": "2026-09-17",
                     "value": 353.1300048828125
@@ -15867,6 +15863,10 @@
                   {
                     "date": "2026-12-09",
                     "value": 228.66000366210938
+                  },
+                  {
+                    "date": "2026-12-10",
+                    "value": 223.0
                   }
                 ]
               }
@@ -15898,17 +15898,13 @@
                 "id": "d9b2a105ae08",
                 "history_key": "equity-TER",
                 "name": "Teradyne(TER)",
-                "name_en": "Teradyne(TER)",
-                "display_value": "$228.7",
-                "change_pct": 3.2604773939223453,
-                "change_pct_label": "+3.3%",
-                "change_abs_label": "$+7.22",
+                "name_en": null,
+                "display_value": "$223.0",
+                "change_pct": -2.4752923867145338,
+                "change_pct_label": "-2.5%",
+                "change_abs_label": "$-5.66",
                 "unit": "$",
                 "history": [
-                  {
-                    "date": "2026-09-16",
-                    "value": 341.1499938964844
-                  },
                   {
                     "date": "2026-09-17",
                     "value": 353.1300048828125
@@ -16144,6 +16140,10 @@
                   {
                     "date": "2026-12-09",
                     "value": 228.66000366210938
+                  },
+                  {
+                    "date": "2026-12-10",
+                    "value": 223.0
                   }
                 ]
               }
@@ -16175,17 +16175,13 @@
                 "id": "308bbd1b432a",
                 "history_key": "equity-NVDA",
                 "name": "NVIDIA(NVDA)",
-                "name_en": "NVIDIA(NVDA)",
-                "display_value": "$132.8",
-                "change_pct": 2.2793829508354735,
-                "change_pct_label": "+2.3%",
-                "change_abs_label": "$+2.96",
+                "name_en": null,
+                "display_value": "$132.7",
+                "change_pct": -0.10729356750514008,
+                "change_pct_label": "-0.1%",
+                "change_abs_label": "$-0.14",
                 "unit": "$",
                 "history": [
-                  {
-                    "date": "2026-09-16",
-                    "value": 213.89999389648438
-                  },
                   {
                     "date": "2026-09-17",
                     "value": 219.33999633789062
@@ -16421,6 +16417,10 @@
                   {
                     "date": "2026-12-09",
                     "value": 132.82000732421875
+                  },
+                  {
+                    "date": "2026-12-10",
+                    "value": 132.6775
                   }
                 ]
               }
@@ -17390,11 +17390,11 @@
         {
           "symbol": "LLY",
           "label": "Eli Lilly(LLY)",
-          "label_en": "Eli Lilly(LLY)",
+          "label_en": "LLY",
           "metric_id": "426f63931dfa",
-          "display_value": "$1,407.7",
-          "change_pct": -1.1523091398787266,
-          "change_pct_label": "-1.2%"
+          "display_value": "$1,401.0",
+          "change_pct": -0.474532154401619,
+          "change_pct_label": "-0.5%"
         },
         {
           "symbol": "NVO",
@@ -20423,11 +20423,11 @@
         {
           "symbol": "LLY",
           "label": "Eli Lilly(LLY)",
-          "label_en": "Eli Lilly(LLY)",
+          "label_en": "LLY",
           "metric_id": "426f63931dfa",
-          "display_value": "$1,407.7",
-          "change_pct": -1.1523091398787266,
-          "change_pct_label": "-1.2%"
+          "display_value": "$1,401.0",
+          "change_pct": -0.474532154401619,
+          "change_pct_label": "-0.5%"
         }
       ],
       "breakdown": {
@@ -21959,17 +21959,13 @@
           "id": "5c34f945ce51",
           "history_key": "equity-GEV",
           "name": "GE Vernova(GEV)",
-          "name_en": "GE Vernova(GEV)",
-          "display_value": "$741.5",
-          "change_pct": 0.2623220165543838,
-          "change_pct_label": "+0.3%",
-          "change_abs_label": "$+1.94",
+          "name_en": null,
+          "display_value": "$728.3",
+          "change_pct": -1.7788493989252419,
+          "change_pct_label": "-1.8%",
+          "change_abs_label": "$-13.19",
           "unit": "$",
           "history": [
-            {
-              "date": "2026-09-16",
-              "value": 925.0900268554688
-            },
             {
               "date": "2026-09-17",
               "value": 924.9299926757812
@@ -22205,6 +22201,10 @@
             {
               "date": "2026-12-09",
               "value": 741.489990234375
+            },
+            {
+              "date": "2026-12-10",
+              "value": 728.3
             }
           ]
         }
@@ -22213,11 +22213,11 @@
         {
           "symbol": "GEV",
           "label": "GE Vernova(GEV)",
-          "label_en": "GE Vernova(GEV)",
+          "label_en": "GEV",
           "metric_id": "5c34f945ce51",
-          "display_value": "$741.5",
-          "change_pct": 0.2623220165543838,
-          "change_pct_label": "+0.3%"
+          "display_value": "$728.3",
+          "change_pct": -1.7788493989252419,
+          "change_pct_label": "-1.8%"
         }
       ],
       "breakdown": {
@@ -22612,17 +22612,13 @@
                 "id": "5c34f945ce51",
                 "history_key": "equity-GEV",
                 "name": "GE Vernova(GEV)",
-                "name_en": "GE Vernova(GEV)",
-                "display_value": "$741.5",
-                "change_pct": 0.2623220165543838,
-                "change_pct_label": "+0.3%",
-                "change_abs_label": "$+1.94",
+                "name_en": null,
+                "display_value": "$728.3",
+                "change_pct": -1.7788493989252419,
+                "change_pct_label": "-1.8%",
+                "change_abs_label": "$-13.19",
                 "unit": "$",
                 "history": [
-                  {
-                    "date": "2026-09-16",
-                    "value": 925.0900268554688
-                  },
                   {
                     "date": "2026-09-17",
                     "value": 924.9299926757812
@@ -22858,6 +22854,10 @@
                   {
                     "date": "2026-12-09",
                     "value": 741.489990234375
+                  },
+                  {
+                    "date": "2026-12-10",
+                    "value": 728.3
                   }
                 ]
               }
