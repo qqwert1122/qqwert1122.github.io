@@ -1,0 +1,25 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "3ARB2JMD6C.com.luceforge.bookStack"
+        ],
+        "components": [
+          {
+            "/": "/book-stack/invite/",
+            "?": {
+              "code": "*"
+            }
+          },
+          {
+            "/": "/book-stack/invite",
+            "?": {
+              "code": "*"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
