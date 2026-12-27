@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "categories": [
     "전체",
     "AI",
@@ -3194,9 +3194,9 @@
           "name": "글로벌 우주 발사 건수",
           "name_en": "Global Space Launch Count",
           "display_value": "27.00 건",
-          "change_pct": 28.57142857142858,
-          "change_pct_label": "+28.6%",
-          "change_abs_label": "+6.00 건",
+          "change_pct": 22.72727272727273,
+          "change_pct_label": "+22.7%",
+          "change_abs_label": "+5.00 건",
           "unit": "건",
           "history": [
             {
@@ -3405,7 +3405,7 @@
             },
             {
               "date": "2026-10-01",
-              "value": 21.0
+              "value": 22.0
             },
             {
               "date": "2026-11-01",
@@ -4107,9 +4107,9 @@
                 "name": "글로벌 우주 발사 건수",
                 "name_en": "Global Space Launch Count",
                 "display_value": "27.00 건",
-                "change_pct": 28.57142857142858,
-                "change_pct_label": "+28.6%",
-                "change_abs_label": "+6.00 건",
+                "change_pct": 22.72727272727273,
+                "change_pct_label": "+22.7%",
+                "change_abs_label": "+5.00 건",
                 "unit": "건",
                 "history": [
                   {
@@ -4318,7 +4318,7 @@
                   },
                   {
                     "date": "2026-10-01",
-                    "value": 21.0
+                    "value": 22.0
                   },
                   {
                     "date": "2026-11-01",
@@ -5515,16 +5515,12 @@
           "history_key": "afdc-stations",
           "name": "미국 EV 충전소 수",
           "name_en": "US EV Charging Stations",
-          "display_value": "92,542.0 곳",
+          "display_value": "92,534.0 곳",
           "change_pct": null,
           "change_pct_label": "n/a",
           "change_abs_label": "n/a",
           "unit": "곳",
           "history": [
-            {
-              "date": "2026-10-28",
-              "value": 90993.0
-            },
             {
               "date": "2026-10-29",
               "value": 91015.0
@@ -5760,6 +5756,10 @@
             {
               "date": "2026-12-26",
               "value": 92542.0
+            },
+            {
+              "date": "2026-12-27",
+              "value": 92534.0
             }
           ]
         }
