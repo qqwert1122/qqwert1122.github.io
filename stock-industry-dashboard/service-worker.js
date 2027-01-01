@@ -1,4 +1,4 @@
-const CACHE_NAME = "stock-dashboard-2027-01-01T01:58:44Z";
+const CACHE_NAME = "stock-dashboard-2027-01-01T03:45:22Z";
 const STATIC_ASSETS = [
   "./",
   "./manifest.webmanifest",
