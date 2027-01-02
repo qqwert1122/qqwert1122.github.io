@@ -1,44 +1,8 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T06:47:36+09:00",
+  "updated_at": "2027-01-02T10:58:31+09:00",
   "count": 60,
   "runs": [
-    {
-      "run_id": "2026-12-25T14:14:03+09:00",
-      "run_type": "briefing-intraday",
-      "started_at": "2026-12-25T14:14:03+09:00",
-      "finished_at": "2026-12-25T14:14:05+09:00",
-      "duration_ms": 2388,
-      "summary": {
-        "success": 1,
-        "no_new_data": 1,
-        "failed": 0
-      },
-      "records": [
-        {
-          "source": "미래 타임라인",
-          "endpoint": "data/future/technologies.yaml",
-          "status": "no_new_data",
-          "message": "15개 기술 타임라인 생성, YAML 경고 1건",
-          "metric_count": 15,
-          "new_data_count": 0,
-          "started_at": "2026-12-25T14:14:05+09:00",
-          "duration_ms": 477,
-          "http_status": null
-        },
-        {
-          "source": "AI 요약",
-          "endpoint": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent",
-          "status": "success",
-          "message": "카드 생성: 유의미한 변화: 비트코인 (Gemini 호출)",
-          "metric_count": 9,
-          "new_data_count": 1,
-          "started_at": "2026-12-25T14:14:03+09:00",
-          "duration_ms": 2388,
-          "http_status": null
-        }
-      ]
-    },
     {
       "run_id": "2026-12-25T21:21:54+09:00",
       "run_type": "prices",
@@ -3864,6 +3828,42 @@
           "new_data_count": 1,
           "started_at": "2027-01-02T06:47:33+09:00",
           "duration_ms": 2117,
+          "http_status": null
+        }
+      ]
+    },
+    {
+      "run_id": "2027-01-02T10:58:31+09:00",
+      "run_type": "briefing-us_close",
+      "started_at": "2027-01-02T10:58:31+09:00",
+      "finished_at": "2027-01-02T10:58:31+09:00",
+      "duration_ms": 317,
+      "summary": {
+        "success": 0,
+        "no_new_data": 2,
+        "failed": 0
+      },
+      "records": [
+        {
+          "source": "미래 타임라인",
+          "endpoint": "data/future/technologies.yaml",
+          "status": "no_new_data",
+          "message": "15개 기술 타임라인 생성, YAML 경고 1건",
+          "metric_count": 15,
+          "new_data_count": 0,
+          "started_at": "2027-01-02T10:58:31+09:00",
+          "duration_ms": 314,
+          "http_status": null
+        },
+        {
+          "source": "AI 요약",
+          "endpoint": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent",
+          "status": "no_new_data",
+          "message": "카드 생성 스킵: 직전 카드 이후 지표 변화 없음",
+          "metric_count": 0,
+          "new_data_count": 0,
+          "started_at": "2027-01-02T10:58:31+09:00",
+          "duration_ms": 317,
           "http_status": null
         }
       ]
